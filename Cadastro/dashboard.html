@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <span class="logo">Meu Sistema</span>
+
+  <div class="user-info">
+    <div class="avatar" id="iniciais">U</div>
+    <div>
+      <strong id="nomeUsuario">Usuário</strong><br>
+      <small id="tipoUsuario">Tipo</small>
+    </div>
+    <button onclick="logout()">Sair</button>
+  </div>
+</header>
+
+<section class="welcome">
+  <h2>Seja bem-vindo(a), <span id="nomePainel"></span>!</h2>
+  <p>Este é o seu painel de controle. Você está logado como <strong id="tipoPainel"></strong>.</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

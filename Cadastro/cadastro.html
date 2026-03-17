@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Criar Conta</h2>
+  <input type="text" id="nome" placeholder="Nome Completo">
+  <input type="email" id="emailCadastro" placeholder="E-mail">
+  <input type="password" id="senhaCadastro" placeholder="Senha">
+
+  <select id="tipo">
+    <option>Administrador</option>
+    <option>Usuário</option>
+  </select>
+
+  <button onclick="cadastrar()">Cadastrar</button>
+  <a href="index.html">Já tem conta? Faça login</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
